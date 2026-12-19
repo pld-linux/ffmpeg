@@ -146,7 +146,7 @@ Summary:	FFmpeg - a very fast video and audio converter
 Summary(pl.UTF-8):	FFmpeg - szybki konwerter audio/wideo
 Name:		ffmpeg
 Version:	9.1
-Release:	2
+Release:	3
 # LGPL or GPL, chosen at configure time (GPL version is more featured)
 # GPL: frei0r libcdio libdavs2 rubberband vidstab x264 x265 xavs xavs2 xvid
 # v3 (allows *GPLv3 or Apache-licensed libs): gmp lensfun opencore-amr vmaf vo-*enc rkmpp
@@ -231,7 +231,7 @@ BuildRequires:	libcdio-paranoia-devel >= 0.90-2
 %if %{with dc1394} || %{with iec61883}
 BuildRequires:	libraw1394-devel >= 2
 %endif
-%{?with_librist:BuildRequires:	librist-devel >= 0.2.7}
+%{?with_librist:BuildRequires:	librist-devel >= 0.2.18}
 %{?with_librsvg:BuildRequires:	librsvg-devel >= 2}
 BuildRequires:	librtmp-devel
 %{?with_ssh:BuildRequires:	libssh-devel >= 0.6.0}
@@ -382,7 +382,7 @@ Requires:	libass%{?_isa} >= 0.11.0
 %{?with_libmysofa:Requires:	libmysofa%{?_isa} >= 0.7}
 %{?with_openmpt:Requires: libopenmpt%{?_isa} >= 0.4.5}
 %{?with_libplacebo:Requires:	libplacebo%{?_isa} >= 7.351.0}
-%{?with_librist:Requires:	librist%{?_isa} >= 0.2.7}
+%{?with_librist:Requires:	librist%{?_isa} >= 0.2.18}
 %{?with_ssh:Requires:	libssh%{?_isa} >= 0.6.0}
 %{?with_theora:Requires:	libtheora%{?_isa} >= 1.0-0.beta3}
 %if %{with va}
@@ -502,7 +502,7 @@ Requires:	libcdio-paranoia-devel%{?_isa} >= 0.90-2
 %if %{with dc1394} || %{with iec61883}
 Requires:	libraw1394-devel%{?_isa} >= 2
 %endif
-%{?with_librist:Requires:	librist-devel%{?_isa} >= 0.2.7}
+%{?with_librist:Requires:	librist-devel%{?_isa} >= 0.2.18}
 %{?with_librsvg:Requires:	librsvg-devel%{?_isa} >= 2}
 Requires:	librtmp-devel%{?_isa}
 %{?with_smb:Requires:	libsmbclient-devel%{?_isa}}
